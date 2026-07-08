@@ -1,0 +1,22 @@
+[
+  { "id": 1,  "nombre": "Pierna de Cerdo",      "tipo": "CERDO" },
+  { "id": 2,  "nombre": "Brazo de Cerdo",       "tipo": "CERDO" },
+  { "id": 3,  "nombre": "Panceta Entera",       "tipo": "CERDO" },
+  { "id": 4,  "nombre": "Costillar de Cerdo",   "tipo": "CERDO" },
+  { "id": 5,  "nombre": "Cabeza de Cerdo",      "tipo": "CERDO" },
+  { "id": 6,  "nombre": "Lomo Entero",          "tipo": "CERDO" },
+  { "id": 7,  "nombre": "Paleta de Cerdo",      "tipo": "CERDO" },
+  { "id": 8,  "nombre": "Pierna de Cerdo",      "tipo": "CERDO" },
+  { "id": 9,  "nombre": "Brazo de Cerdo",       "tipo": "CERDO" },
+  { "id": 10, "nombre": "Costillar de Cerdo",   "tipo": "CERDO" },
+  { "id": 11, "nombre": "Panceta Entera",       "tipo": "CERDO" },
+  { "id": 12, "nombre": "CORDERO EN 4 PIEZAS",  "tipo": "ESPECIAL" },
+  { "id": 13, "nombre": "S/. 100.00",           "tipo": "EFECTIVO" },
+  { "id": 14, "nombre": "S/. 100.00",           "tipo": "EFECTIVO" },
+  { "id": 15, "nombre": "S/. 100.00",           "tipo": "EFECTIVO" },
+  { "id": 16, "nombre": "S/. 100.00",           "tipo": "EFECTIVO" },
+  { "id": 17, "nombre": "S/. 100.00",           "tipo": "EFECTIVO" },
+  { "id": 18, "nombre": "S/. 100.00",           "tipo": "EFECTIVO" },
+  { "id": 19, "nombre": "S/. 100.00",           "tipo": "EFECTIVO" },
+  { "id": 20, "nombre": "S/. 100.00",           "tipo": "EFECTIVO" }
+]
